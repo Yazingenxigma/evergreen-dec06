@@ -1,0 +1,13 @@
+{
+  "tickets_processed": 68,
+  "processing_seconds_total": 0.003,
+  "processing_ms_per_ticket": 0.04,
+  "drafts_for_approval": 48,
+  "draft_coverage_pct": 70.6,
+  "escalated_to_human": 13,
+  "human_classifies": 7,
+  "classification_accuracy_pct": 89.7,
+  "draft_accuracy_pct": 100.0,
+  "escalation_recall_pct": 100.0,
+  "escalation_false_alarms": 1
+}

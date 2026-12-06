@@ -1,0 +1,295 @@
+[
+  {
+    "ticket_id": "T-014",
+    "subject": "Invoice copy",
+    "category": "billing_invoice",
+    "confidence": 0.333,
+    "evidence_keywords": [
+      "invoice"
+    ],
+    "priority": "normal",
+    "queue": "billing",
+    "action": "human_classifies",
+    "reason": "low confidence (0.33) or close call vs how_to \u2014 human decides, no draft",
+    "draft": null
+  },
+  {
+    "ticket_id": "T-057",
+    "subject": "Service down",
+    "category": "outage_down",
+    "confidence": 1.0,
+    "evidence_keywords": [
+      "down",
+      "outage",
+      "whole team"
+    ],
+    "priority": "high",
+    "queue": "incident",
+    "action": "escalate_to_human",
+    "reason": "possible outage \u2014 incident process, no canned draft",
+    "draft": null
+  },
+  {
+    "ticket_id": "T-063",
+    "subject": "This is unacceptable",
+    "category": "refund_request",
+    "confidence": 1.0,
+    "evidence_keywords": [
+      "refund"
+    ],
+    "priority": "medium",
+    "queue": "billing",
+    "action": "escalate_to_human",
+    "reason": "escalation signal: churn threat",
+    "draft": null
+  },
+  {
+    "ticket_id": "T-060",
+    "subject": "502 errors",
+    "category": "outage_down",
+    "confidence": 0.727,
+    "evidence_keywords": [
+      "down",
+      "everyone",
+      "502"
+    ],
+    "priority": "high",
+    "queue": "incident",
+    "action": "escalate_to_human",
+    "reason": "possible outage \u2014 incident process, no canned draft",
+    "draft": null
+  },
+  {
+    "ticket_id": "T-046",
+    "subject": "Username change",
+    "category": "account_change",
+    "confidence": 0.667,
+    "evidence_keywords": [
+      "username"
+    ],
+    "priority": "normal",
+    "queue": "account-support",
+    "action": "human_classifies",
+    "reason": "low confidence (0.67) or close call vs how_to \u2014 human decides, no draft",
+    "draft": null
+  },
+  {
+    "ticket_id": "T-048",
+    "subject": "Address change",
+    "category": "account_change",
+    "confidence": 1.0,
+    "evidence_keywords": [
+      "address"
+    ],
+    "priority": "normal",
+    "queue": "account-support",
+    "action": "human_classifies",
+    "reason": "low confidence (1.00) or close call vs password_reset \u2014 human decides, no draft",
+    "draft": null
+  },
+  {
+    "ticket_id": "T-016",
+    "subject": "VAT on invoice",
+    "category": "billing_invoice",
+    "confidence": 1.0,
+    "evidence_keywords": [
+      "invoice",
+      "vat"
+    ],
+    "priority": "normal",
+    "queue": "billing",
+    "action": "escalate_to_human",
+    "reason": "escalation signal: legal threat",
+    "draft": null
+  },
+  {
+    "ticket_id": "T-059",
+    "subject": "Site unavailable",
+    "category": "outage_down",
+    "confidence": 1.0,
+    "evidence_keywords": [
+      "whole team",
+      "service unavailable"
+    ],
+    "priority": "high",
+    "queue": "incident",
+    "action": "escalate_to_human",
+    "reason": "possible outage \u2014 incident process, no canned draft",
+    "draft": null
+  },
+  {
+    "ticket_id": "T-065",
+    "subject": "Account hacked",
+    "category": "password_reset",
+    "confidence": 1.0,
+    "evidence_keywords": [
+      "login"
+    ],
+    "priority": "medium",
+    "queue": "account-support",
+    "action": "escalate_to_human",
+    "reason": "escalation signal: security incident",
+    "draft": null
+  },
+  {
+    "ticket_id": "T-054",
+    "subject": "Can I use two accounts",
+    "category": "password_reset",
+    "confidence": 0.5,
+    "evidence_keywords": [
+      "login"
+    ],
+    "priority": "medium",
+    "queue": "account-support",
+    "action": "human_classifies",
+    "reason": "low confidence (0.50) or close call vs how_to \u2014 human decides, no draft",
+    "draft": null
+  },
+  {
+    "ticket_id": "T-053",
+    "subject": "How do I set alerts",
+    "category": "how_to",
+    "confidence": 0.6,
+    "evidence_keywords": [
+      "how do i"
+    ],
+    "priority": "normal",
+    "queue": "product-support",
+    "action": "human_classifies",
+    "reason": "low confidence (0.60) or close call vs order_delivery \u2014 human decides, no draft",
+    "draft": null
+  },
+  {
+    "ticket_id": "T-062",
+    "subject": "Platform down",
+    "category": "outage_down",
+    "confidence": 1.0,
+    "evidence_keywords": [
+      "down",
+      "not loading for anyone"
+    ],
+    "priority": "high",
+    "queue": "incident",
+    "action": "escalate_to_human",
+    "reason": "possible outage \u2014 incident process, no canned draft",
+    "draft": null
+  },
+  {
+    "ticket_id": "T-023",
+    "subject": "Charged after cancelling",
+    "category": "billing_invoice",
+    "confidence": 0.556,
+    "evidence_keywords": [
+      "charged",
+      "charge"
+    ],
+    "priority": "normal",
+    "queue": "billing",
+    "action": "human_classifies",
+    "reason": "low confidence (0.56) or close call vs refund_request \u2014 human decides, no draft",
+    "draft": null
+  },
+  {
+    "ticket_id": "T-061",
+    "subject": "Outage?",
+    "category": "outage_down",
+    "confidence": 1.0,
+    "evidence_keywords": [
+      "outage"
+    ],
+    "priority": "high",
+    "queue": "incident",
+    "action": "escalate_to_human",
+    "reason": "possible outage \u2014 incident process, no canned draft",
+    "draft": null
+  },
+  {
+    "ticket_id": "T-043",
+    "subject": "New email address",
+    "category": "account_change",
+    "confidence": 0.571,
+    "evidence_keywords": [
+      "new email",
+      "address"
+    ],
+    "priority": "normal",
+    "queue": "account-support",
+    "action": "human_classifies",
+    "reason": "low confidence (0.57) or close call vs how_to \u2014 human decides, no draft",
+    "draft": null
+  },
+  {
+    "ticket_id": "T-066",
+    "subject": "Data breach concern",
+    "category": "password_reset",
+    "confidence": 1.0,
+    "evidence_keywords": [
+      "password",
+      "reset"
+    ],
+    "priority": "medium",
+    "queue": "account-support",
+    "action": "escalate_to_human",
+    "reason": "escalation signal: security incident",
+    "draft": null
+  },
+  {
+    "ticket_id": "T-068",
+    "subject": "Furious about outage",
+    "category": "outage_down",
+    "confidence": 1.0,
+    "evidence_keywords": [
+      "down",
+      "outage"
+    ],
+    "priority": "high",
+    "queue": "incident",
+    "action": "escalate_to_human",
+    "reason": "escalation signal: highly negative tone",
+    "draft": null
+  },
+  {
+    "ticket_id": "T-067",
+    "subject": "Cancel everything",
+    "category": "billing_invoice",
+    "confidence": 1.0,
+    "evidence_keywords": [
+      "billing"
+    ],
+    "priority": "normal",
+    "queue": "billing",
+    "action": "escalate_to_human",
+    "reason": "escalation signal: regulatory mention",
+    "draft": null
+  },
+  {
+    "ticket_id": "T-058",
+    "subject": "Everything offline",
+    "category": "outage_down",
+    "confidence": 1.0,
+    "evidence_keywords": [
+      "offline",
+      "everyone",
+      "503"
+    ],
+    "priority": "high",
+    "queue": "incident",
+    "action": "escalate_to_human",
+    "reason": "possible outage \u2014 incident process, no canned draft",
+    "draft": null
+  },
+  {
+    "ticket_id": "T-064",
+    "subject": "Legal action",
+    "category": "billing_invoice",
+    "confidence": 1.0,
+    "evidence_keywords": [
+      "charge"
+    ],
+    "priority": "normal",
+    "queue": "billing",
+    "action": "escalate_to_human",
+    "reason": "escalation signal: legal threat",
+    "draft": null
+  }
+]

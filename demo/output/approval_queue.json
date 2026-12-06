@@ -1,0 +1,750 @@
+[
+  {
+    "ticket_id": "T-026",
+    "subject": "Parcel late",
+    "category": "order_delivery",
+    "confidence": 1.0,
+    "evidence_keywords": [
+      "order",
+      "delivery",
+      "tracking",
+      "parcel",
+      "late"
+    ],
+    "priority": "normal",
+    "queue": "orders",
+    "action": "draft_for_approval",
+    "reason": "confident classification; draft waits for human approval",
+    "draft": "Hi Chris, thanks for checking in. I can see order 55210 on your account. Tracking updates appear as soon as the carrier scans the parcel; if there's no movement for 48 hours, reply here and we'll chase the carrier for you. \u2014 Support"
+  },
+  {
+    "ticket_id": "T-040",
+    "subject": "Glitch in reports",
+    "category": "bug_report",
+    "confidence": 1.0,
+    "evidence_keywords": [
+      "broken",
+      "glitch"
+    ],
+    "priority": "normal",
+    "queue": "product-support",
+    "action": "draft_for_approval",
+    "reason": "confident classification; draft waits for human approval",
+    "draft": "Hi Tom, thanks for reporting this \u2014 sorry for the disruption. I've logged it for our product team with your details. To help us reproduce it, could you confirm your device/browser and the steps right before it happened? We'll update you here as soon as there's a fix or workaround. \u2014 Support"
+  },
+  {
+    "ticket_id": "T-025",
+    "subject": "Where is my order",
+    "category": "order_delivery",
+    "confidence": 1.0,
+    "evidence_keywords": [
+      "order",
+      "delivery",
+      "tracking",
+      "where is my"
+    ],
+    "priority": "normal",
+    "queue": "orders",
+    "action": "draft_for_approval",
+    "reason": "confident classification; draft waits for human approval",
+    "draft": "Hi David, thanks for checking in. I can see order ORD88412 on your account. Tracking updates appear as soon as the carrier scans the parcel; if there's no movement for 48 hours, reply here and we'll chase the carrier for you. \u2014 Support"
+  },
+  {
+    "ticket_id": "T-017",
+    "subject": "Refund please",
+    "category": "refund_request",
+    "confidence": 0.615,
+    "evidence_keywords": [
+      "refund",
+      "money back"
+    ],
+    "priority": "medium",
+    "queue": "billing",
+    "action": "draft_for_approval",
+    "reason": "confident classification; draft waits for human approval",
+    "draft": "Hi Priya, sorry for the trouble. I've passed your refund request to our billing team with your ticket details \u2014 they'll confirm eligibility and process it to your original payment method. You'll get an email confirmation once it's done. \u2014 Support"
+  },
+  {
+    "ticket_id": "T-009",
+    "subject": "Invoice for last month",
+    "category": "billing_invoice",
+    "confidence": 1.0,
+    "evidence_keywords": [
+      "invoice",
+      "receipt",
+      "subscription",
+      "vat"
+    ],
+    "priority": "normal",
+    "queue": "billing",
+    "action": "draft_for_approval",
+    "reason": "confident classification; draft waits for human approval",
+    "draft": "Hi Chris, thanks for your message. You can download invoices and receipts any time under Settings \u2192 Billing \u2192 Invoices. If a charge looks wrong, reply with the date and amount and our billing team will review it within one business day. \u2014 Support"
+  },
+  {
+    "ticket_id": "T-028",
+    "subject": "Delivery question",
+    "category": "order_delivery",
+    "confidence": 1.0,
+    "evidence_keywords": [
+      "order",
+      "delivery",
+      "delivered",
+      "arrived"
+    ],
+    "priority": "normal",
+    "queue": "orders",
+    "action": "draft_for_approval",
+    "reason": "confident classification; draft waits for human approval",
+    "draft": "Hi Chris, thanks for checking in. I can see order ORD10993 on your account. Tracking updates appear as soon as the carrier scans the parcel; if there's no movement for 48 hours, reply here and we'll chase the carrier for you. \u2014 Support"
+  },
+  {
+    "ticket_id": "T-051",
+    "subject": "Is it possible to schedule",
+    "category": "how_to",
+    "confidence": 1.0,
+    "evidence_keywords": [
+      "where can i",
+      "is it possible",
+      "can i"
+    ],
+    "priority": "normal",
+    "queue": "product-support",
+    "action": "draft_for_approval",
+    "reason": "confident classification; draft waits for human approval",
+    "draft": "Hi Anna, great question. You'll find a short step-by-step guide in our Help Centre under the topic you mentioned; if you'd like, reply with what you're trying to achieve and we'll walk you through it here. \u2014 Support"
+  },
+  {
+    "ticket_id": "T-042",
+    "subject": "Update address",
+    "category": "account_change",
+    "confidence": 1.0,
+    "evidence_keywords": [
+      "update my address",
+      "address"
+    ],
+    "priority": "normal",
+    "queue": "account-support",
+    "action": "draft_for_approval",
+    "reason": "confident classification; draft waits for human approval",
+    "draft": "Hi Hannah, happy to help. You can update your account details under Settings \u2192 Profile; email changes need a quick confirmation click on the new address. If anything there is greyed out, reply here and we'll make the change for you after a quick identity check. \u2014 Support"
+  },
+  {
+    "ticket_id": "T-047",
+    "subject": "Email update help",
+    "category": "account_change",
+    "confidence": 1.0,
+    "evidence_keywords": [
+      "update my email"
+    ],
+    "priority": "normal",
+    "queue": "account-support",
+    "action": "draft_for_approval",
+    "reason": "confident classification; draft waits for human approval",
+    "draft": "Hi Chris, happy to help. You can update your account details under Settings \u2192 Profile; email changes need a quick confirmation click on the new address. If anything there is greyed out, reply here and we'll make the change for you after a quick identity check. \u2014 Support"
+  },
+  {
+    "ticket_id": "T-024",
+    "subject": "Duplicate charge refund",
+    "category": "refund_request",
+    "confidence": 0.667,
+    "evidence_keywords": [
+      "refund"
+    ],
+    "priority": "medium",
+    "queue": "billing",
+    "action": "draft_for_approval",
+    "reason": "confident classification; draft waits for human approval",
+    "draft": "Hi Tom, sorry for the trouble. I've passed your refund request to our billing team with your ticket details \u2014 they'll confirm eligibility and process it to your original payment method. You'll get an email confirmation once it's done. \u2014 Support"
+  },
+  {
+    "ticket_id": "T-035",
+    "subject": "Export broken",
+    "category": "bug_report",
+    "confidence": 1.0,
+    "evidence_keywords": [
+      "error",
+      "broken",
+      "keeps failing"
+    ],
+    "priority": "normal",
+    "queue": "product-support",
+    "action": "draft_for_approval",
+    "reason": "confident classification; draft waits for human approval",
+    "draft": "Hi Lena, thanks for reporting this \u2014 sorry for the disruption. I've logged it for our product team with your details. To help us reproduce it, could you confirm your device/browser and the steps right before it happened? We'll update you here as soon as there's a fix or workaround. \u2014 Support"
+  },
+  {
+    "ticket_id": "T-007",
+    "subject": "Verification code never comes",
+    "category": "password_reset",
+    "confidence": 1.0,
+    "evidence_keywords": [
+      "login",
+      "verification code"
+    ],
+    "priority": "high",
+    "queue": "account-support",
+    "action": "draft_for_approval",
+    "reason": "confident classification; draft waits for human approval",
+    "draft": "Hi Tom, thanks for reaching out. You can reset your password from the sign-in page by choosing 'Forgot password' \u2014 we'll email you a secure link that works for 30 minutes. If the email doesn't arrive within a few minutes, check spam, then reply here and we'll help you get back in. \u2014 Support"
+  },
+  {
+    "ticket_id": "T-002",
+    "subject": "Password reset not working",
+    "category": "password_reset",
+    "confidence": 0.769,
+    "evidence_keywords": [
+      "password",
+      "forgot",
+      "reset",
+      "login"
+    ],
+    "priority": "medium",
+    "queue": "account-support",
+    "action": "draft_for_approval",
+    "reason": "confident classification; draft waits for human approval",
+    "draft": "Hi Lena, thanks for reaching out. You can reset your password from the sign-in page by choosing 'Forgot password' \u2014 we'll email you a secure link that works for 30 minutes. If the email doesn't arrive within a few minutes, check spam, then reply here and we'll help you get back in. \u2014 Support"
+  },
+  {
+    "ticket_id": "T-034",
+    "subject": "Blank screen",
+    "category": "bug_report",
+    "confidence": 0.75,
+    "evidence_keywords": [
+      "blank screen",
+      "doesn't load"
+    ],
+    "priority": "normal",
+    "queue": "product-support",
+    "action": "draft_for_approval",
+    "reason": "confident classification; draft waits for human approval",
+    "draft": "Hi Anna, thanks for reporting this \u2014 sorry for the disruption. I've logged it for our product team with your details. To help us reproduce it, could you confirm your device/browser and the steps right before it happened? We'll update you here as soon as there's a fix or workaround. \u2014 Support"
+  },
+  {
+    "ticket_id": "T-041",
+    "subject": "Change my email",
+    "category": "account_change",
+    "confidence": 1.0,
+    "evidence_keywords": [
+      "change my email",
+      "address"
+    ],
+    "priority": "normal",
+    "queue": "account-support",
+    "action": "draft_for_approval",
+    "reason": "confident classification; draft waits for human approval",
+    "draft": "Hi Chris, happy to help. You can update your account details under Settings \u2192 Profile; email changes need a quick confirmation click on the new address. If anything there is greyed out, reply here and we'll make the change for you after a quick identity check. \u2014 Support"
+  },
+  {
+    "ticket_id": "T-052",
+    "subject": "Guide for beginners",
+    "category": "how_to",
+    "confidence": 1.0,
+    "evidence_keywords": [
+      "guide",
+      "tutorial"
+    ],
+    "priority": "normal",
+    "queue": "product-support",
+    "action": "draft_for_approval",
+    "reason": "confident classification; draft waits for human approval",
+    "draft": "Hi Priya, great question. You'll find a short step-by-step guide in our Help Centre under the topic you mentioned; if you'd like, reply with what you're trying to achieve and we'll walk you through it here. \u2014 Support"
+  },
+  {
+    "ticket_id": "T-015",
+    "subject": "Charged but no plan",
+    "category": "billing_invoice",
+    "confidence": 1.0,
+    "evidence_keywords": [
+      "charged",
+      "charge",
+      "billing",
+      "subscription"
+    ],
+    "priority": "normal",
+    "queue": "billing",
+    "action": "draft_for_approval",
+    "reason": "confident classification; draft waits for human approval",
+    "draft": "Hi Grace, thanks for your message. You can download invoices and receipts any time under Settings \u2192 Billing \u2192 Invoices. If a charge looks wrong, reply with the date and amount and our billing team will review it within one business day. \u2014 Support"
+  },
+  {
+    "ticket_id": "T-001",
+    "subject": "Can't log in",
+    "category": "password_reset",
+    "confidence": 0.889,
+    "evidence_keywords": [
+      "password",
+      "forgot",
+      "reset",
+      "locked out",
+      "can't log in"
+    ],
+    "priority": "medium",
+    "queue": "account-support",
+    "action": "draft_for_approval",
+    "reason": "confident classification; draft waits for human approval",
+    "draft": "Hi Lucas, thanks for reaching out. You can reset your password from the sign-in page by choosing 'Forgot password' \u2014 we'll email you a secure link that works for 30 minutes. If the email doesn't arrive within a few minutes, check spam, then reply here and we'll help you get back in. \u2014 Support"
+  },
+  {
+    "ticket_id": "T-012",
+    "subject": "Receipt needed",
+    "category": "billing_invoice",
+    "confidence": 1.0,
+    "evidence_keywords": [
+      "charge",
+      "billing",
+      "receipt",
+      "tax"
+    ],
+    "priority": "normal",
+    "queue": "billing",
+    "action": "draft_for_approval",
+    "reason": "confident classification; draft waits for human approval",
+    "draft": "Hi Sofia, thanks for your message. You can download invoices and receipts any time under Settings \u2192 Billing \u2192 Invoices. If a charge looks wrong, reply with the date and amount and our billing team will review it within one business day. \u2014 Support"
+  },
+  {
+    "ticket_id": "T-045",
+    "subject": "Update phone number",
+    "category": "account_change",
+    "confidence": 1.0,
+    "evidence_keywords": [
+      "phone number"
+    ],
+    "priority": "normal",
+    "queue": "account-support",
+    "action": "draft_for_approval",
+    "reason": "confident classification; draft waits for human approval",
+    "draft": "Hi Tom, happy to help. You can update your account details under Settings \u2192 Profile; email changes need a quick confirmation click on the new address. If anything there is greyed out, reply here and we'll make the change for you after a quick identity check. \u2014 Support"
+  },
+  {
+    "ticket_id": "T-013",
+    "subject": "Payment failed again",
+    "category": "billing_invoice",
+    "confidence": 1.0,
+    "evidence_keywords": [
+      "billing",
+      "payment failed"
+    ],
+    "priority": "normal",
+    "queue": "billing",
+    "action": "draft_for_approval",
+    "reason": "confident classification; draft waits for human approval",
+    "draft": "Hi Ben, thanks for your message. You can download invoices and receipts any time under Settings \u2192 Billing \u2192 Invoices. If a charge looks wrong, reply with the date and amount and our billing team will review it within one business day. \u2014 Support"
+  },
+  {
+    "ticket_id": "T-029",
+    "subject": "Tracking stuck",
+    "category": "order_delivery",
+    "confidence": 1.0,
+    "evidence_keywords": [
+      "order",
+      "tracking",
+      "parcel"
+    ],
+    "priority": "normal",
+    "queue": "orders",
+    "action": "draft_for_approval",
+    "reason": "confident classification; draft waits for human approval",
+    "draft": "Hi Chris, thanks for checking in. Tracking updates appear as soon as the carrier scans the parcel; if there's no movement for 48 hours, reply here and we'll chase the carrier for you. \u2014 Support"
+  },
+  {
+    "ticket_id": "T-020",
+    "subject": "Double charged",
+    "category": "refund_request",
+    "confidence": 0.688,
+    "evidence_keywords": [
+      "money back",
+      "double charged",
+      "want my money"
+    ],
+    "priority": "high",
+    "queue": "billing",
+    "action": "draft_for_approval",
+    "reason": "confident classification; draft waits for human approval",
+    "draft": "Hi Anna, sorry for the trouble. I've passed your refund request to our billing team with your ticket details \u2014 they'll confirm eligibility and process it to your original payment method. You'll get an email confirmation once it's done. \u2014 Support"
+  },
+  {
+    "ticket_id": "T-004",
+    "subject": "Locked out",
+    "category": "password_reset",
+    "confidence": 0.769,
+    "evidence_keywords": [
+      "password",
+      "reset",
+      "locked out"
+    ],
+    "priority": "medium",
+    "queue": "account-support",
+    "action": "draft_for_approval",
+    "reason": "confident classification; draft waits for human approval",
+    "draft": "Hi Ben, thanks for reaching out. You can reset your password from the sign-in page by choosing 'Forgot password' \u2014 we'll email you a secure link that works for 30 minutes. If the email doesn't arrive within a few minutes, check spam, then reply here and we'll help you get back in. \u2014 Support"
+  },
+  {
+    "ticket_id": "T-050",
+    "subject": "How to add team members",
+    "category": "how_to",
+    "confidence": 1.0,
+    "evidence_keywords": [
+      "how to"
+    ],
+    "priority": "normal",
+    "queue": "product-support",
+    "action": "draft_for_approval",
+    "reason": "confident classification; draft waits for human approval",
+    "draft": "Hi Tom, great question. You'll find a short step-by-step guide in our Help Centre under the topic you mentioned; if you'd like, reply with what you're trying to achieve and we'll walk you through it here. \u2014 Support"
+  },
+  {
+    "ticket_id": "T-031",
+    "subject": "Shipping delay",
+    "category": "order_delivery",
+    "confidence": 1.0,
+    "evidence_keywords": [
+      "order",
+      "package",
+      "shipping",
+      "where is my"
+    ],
+    "priority": "normal",
+    "queue": "orders",
+    "action": "draft_for_approval",
+    "reason": "confident classification; draft waits for human approval",
+    "draft": "Hi Ben, thanks for checking in. I can see order ORD33018 on your account. Tracking updates appear as soon as the carrier scans the parcel; if there's no movement for 48 hours, reply here and we'll chase the carrier for you. \u2014 Support"
+  },
+  {
+    "ticket_id": "T-018",
+    "subject": "Charged twice",
+    "category": "refund_request",
+    "confidence": 0.615,
+    "evidence_keywords": [
+      "refund",
+      "charged twice"
+    ],
+    "priority": "medium",
+    "queue": "billing",
+    "action": "draft_for_approval",
+    "reason": "confident classification; draft waits for human approval",
+    "draft": "Hi David, sorry for the trouble. I've passed your refund request to our billing team with your ticket details \u2014 they'll confirm eligibility and process it to your original payment method. You'll get an email confirmation once it's done. \u2014 Support"
+  },
+  {
+    "ticket_id": "T-006",
+    "subject": "Sign in fails",
+    "category": "password_reset",
+    "confidence": 1.0,
+    "evidence_keywords": [
+      "password",
+      "reset",
+      "sign in"
+    ],
+    "priority": "medium",
+    "queue": "account-support",
+    "action": "draft_for_approval",
+    "reason": "confident classification; draft waits for human approval",
+    "draft": "Hi Anna, thanks for reaching out. You can reset your password from the sign-in page by choosing 'Forgot password' \u2014 we'll email you a secure link that works for 30 minutes. If the email doesn't arrive within a few minutes, check spam, then reply here and we'll help you get back in. \u2014 Support"
+  },
+  {
+    "ticket_id": "T-056",
+    "subject": "How to connect calendar",
+    "category": "how_to",
+    "confidence": 1.0,
+    "evidence_keywords": [
+      "how to"
+    ],
+    "priority": "high",
+    "queue": "product-support",
+    "action": "draft_for_approval",
+    "reason": "confident classification; draft waits for human approval",
+    "draft": "Hi Sofia, great question. You'll find a short step-by-step guide in our Help Centre under the topic you mentioned; if you'd like, reply with what you're trying to achieve and we'll walk you through it here. \u2014 Support"
+  },
+  {
+    "ticket_id": "T-030",
+    "subject": "Wrong address delivery",
+    "category": "order_delivery",
+    "confidence": 0.889,
+    "evidence_keywords": [
+      "order",
+      "delivery",
+      "delivered"
+    ],
+    "priority": "normal",
+    "queue": "orders",
+    "action": "draft_for_approval",
+    "reason": "confident classification; draft waits for human approval",
+    "draft": "Hi Peter, thanks for checking in. I can see order 99120 on your account. Tracking updates appear as soon as the carrier scans the parcel; if there's no movement for 48 hours, reply here and we'll chase the carrier for you. \u2014 Support"
+  },
+  {
+    "ticket_id": "T-038",
+    "subject": "Error when uploading",
+    "category": "bug_report",
+    "confidence": 1.0,
+    "evidence_keywords": [
+      "error",
+      "won't load"
+    ],
+    "priority": "normal",
+    "queue": "product-support",
+    "action": "draft_for_approval",
+    "reason": "confident classification; draft waits for human approval",
+    "draft": "Hi Lena, thanks for reporting this \u2014 sorry for the disruption. I've logged it for our product team with your details. To help us reproduce it, could you confirm your device/browser and the steps right before it happened? We'll update you here as soon as there's a fix or workaround. \u2014 Support"
+  },
+  {
+    "ticket_id": "T-055",
+    "subject": "Where can I find templates",
+    "category": "how_to",
+    "confidence": 0.833,
+    "evidence_keywords": [
+      "where can i",
+      "can i",
+      "tutorial"
+    ],
+    "priority": "normal",
+    "queue": "product-support",
+    "action": "draft_for_approval",
+    "reason": "confident classification; draft waits for human approval",
+    "draft": "Hi Ifeoma, great question. You'll find a short step-by-step guide in our Help Centre under the topic you mentioned; if you'd like, reply with what you're trying to achieve and we'll walk you through it here. \u2014 Support"
+  },
+  {
+    "ticket_id": "T-021",
+    "subject": "Refund for unused plan",
+    "category": "refund_request",
+    "confidence": 1.0,
+    "evidence_keywords": [
+      "refund"
+    ],
+    "priority": "medium",
+    "queue": "billing",
+    "action": "draft_for_approval",
+    "reason": "confident classification; draft waits for human approval",
+    "draft": "Hi Grace, sorry for the trouble. I've passed your refund request to our billing team with your ticket details \u2014 they'll confirm eligibility and process it to your original payment method. You'll get an email confirmation once it's done. \u2014 Support"
+  },
+  {
+    "ticket_id": "T-037",
+    "subject": "Not working on mobile",
+    "category": "bug_report",
+    "confidence": 1.0,
+    "evidence_keywords": [
+      "not working"
+    ],
+    "priority": "normal",
+    "queue": "product-support",
+    "action": "draft_for_approval",
+    "reason": "confident classification; draft waits for human approval",
+    "draft": "Hi Grace, thanks for reporting this \u2014 sorry for the disruption. I've logged it for our product team with your details. To help us reproduce it, could you confirm your device/browser and the steps right before it happened? We'll update you here as soon as there's a fix or workaround. \u2014 Support"
+  },
+  {
+    "ticket_id": "T-036",
+    "subject": "Freezes on save",
+    "category": "bug_report",
+    "confidence": 1.0,
+    "evidence_keywords": [
+      "bug",
+      "freezes"
+    ],
+    "priority": "normal",
+    "queue": "product-support",
+    "action": "draft_for_approval",
+    "reason": "confident classification; draft waits for human approval",
+    "draft": "Hi Hannah, thanks for reporting this \u2014 sorry for the disruption. I've logged it for our product team with your details. To help us reproduce it, could you confirm your device/browser and the steps right before it happened? We'll update you here as soon as there's a fix or workaround. \u2014 Support"
+  },
+  {
+    "ticket_id": "T-003",
+    "subject": "2FA code problem",
+    "category": "password_reset",
+    "confidence": 1.0,
+    "evidence_keywords": [
+      "sign in",
+      "2fa",
+      "two-factor",
+      "verification code"
+    ],
+    "priority": "medium",
+    "queue": "account-support",
+    "action": "draft_for_approval",
+    "reason": "confident classification; draft waits for human approval",
+    "draft": "Hi Peter, thanks for reaching out. You can reset your password from the sign-in page by choosing 'Forgot password' \u2014 we'll email you a secure link that works for 30 minutes. If the email doesn't arrive within a few minutes, check spam, then reply here and we'll help you get back in. \u2014 Support"
+  },
+  {
+    "ticket_id": "T-032",
+    "subject": "Delivered but missing",
+    "category": "order_delivery",
+    "confidence": 1.0,
+    "evidence_keywords": [
+      "order",
+      "delivered",
+      "tracking",
+      "parcel"
+    ],
+    "priority": "normal",
+    "queue": "orders",
+    "action": "draft_for_approval",
+    "reason": "confident classification; draft waits for human approval",
+    "draft": "Hi David, thanks for checking in. I can see order 66402 on your account. Tracking updates appear as soon as the carrier scans the parcel; if there's no movement for 48 hours, reply here and we'll chase the carrier for you. \u2014 Support"
+  },
+  {
+    "ticket_id": "T-010",
+    "subject": "Card declined",
+    "category": "billing_invoice",
+    "confidence": 1.0,
+    "evidence_keywords": [
+      "payment failed",
+      "card declined"
+    ],
+    "priority": "normal",
+    "queue": "billing",
+    "action": "draft_for_approval",
+    "reason": "confident classification; draft waits for human approval",
+    "draft": "Hi Ben, thanks for your message. You can download invoices and receipts any time under Settings \u2192 Billing \u2192 Invoices. If a charge looks wrong, reply with the date and amount and our billing team will review it within one business day. \u2014 Support"
+  },
+  {
+    "ticket_id": "T-022",
+    "subject": "Money back request",
+    "category": "refund_request",
+    "confidence": 1.0,
+    "evidence_keywords": [
+      "refund",
+      "money back"
+    ],
+    "priority": "medium",
+    "queue": "billing",
+    "action": "draft_for_approval",
+    "reason": "confident classification; draft waits for human approval",
+    "draft": "Hi Ben, sorry for the trouble. I've passed your refund request to our billing team with your ticket details \u2014 they'll confirm eligibility and process it to your original payment method. You'll get an email confirmation once it's done. \u2014 Support"
+  },
+  {
+    "ticket_id": "T-049",
+    "subject": "How do I export",
+    "category": "how_to",
+    "confidence": 1.0,
+    "evidence_keywords": [
+      "how do i"
+    ],
+    "priority": "normal",
+    "queue": "product-support",
+    "action": "draft_for_approval",
+    "reason": "confident classification; draft waits for human approval",
+    "draft": "Hi Fatima, great question. You'll find a short step-by-step guide in our Help Centre under the topic you mentioned; if you'd like, reply with what you're trying to achieve and we'll walk you through it here. \u2014 Support"
+  },
+  {
+    "ticket_id": "T-027",
+    "subject": "Package not arrived",
+    "category": "order_delivery",
+    "confidence": 1.0,
+    "evidence_keywords": [
+      "order",
+      "package",
+      "arrived",
+      "shipping"
+    ],
+    "priority": "normal",
+    "queue": "orders",
+    "action": "draft_for_approval",
+    "reason": "confident classification; draft waits for human approval",
+    "draft": "Hi Ben, thanks for checking in. I can see order 77341 on your account. Tracking updates appear as soon as the carrier scans the parcel; if there's no movement for 48 hours, reply here and we'll chase the carrier for you. \u2014 Support"
+  },
+  {
+    "ticket_id": "T-033",
+    "subject": "App crashes on export",
+    "category": "bug_report",
+    "confidence": 1.0,
+    "evidence_keywords": [
+      "error",
+      "crash"
+    ],
+    "priority": "normal",
+    "queue": "product-support",
+    "action": "draft_for_approval",
+    "reason": "confident classification; draft waits for human approval",
+    "draft": "Hi Ben, thanks for reporting this \u2014 sorry for the disruption. I've logged it for our product team with your details. To help us reproduce it, could you confirm your device/browser and the steps right before it happened? We'll update you here as soon as there's a fix or workaround. \u2014 Support"
+  },
+  {
+    "ticket_id": "T-008",
+    "subject": "Forgot password",
+    "category": "password_reset",
+    "confidence": 1.0,
+    "evidence_keywords": [
+      "password",
+      "forgot"
+    ],
+    "priority": "medium",
+    "queue": "account-support",
+    "action": "draft_for_approval",
+    "reason": "confident classification; draft waits for human approval",
+    "draft": "Hi Fatima, thanks for reaching out. You can reset your password from the sign-in page by choosing 'Forgot password' \u2014 we'll email you a secure link that works for 30 minutes. If the email doesn't arrive within a few minutes, check spam, then reply here and we'll help you get back in. \u2014 Support"
+  },
+  {
+    "ticket_id": "T-005",
+    "subject": "Reset email missing",
+    "category": "password_reset",
+    "confidence": 1.0,
+    "evidence_keywords": [
+      "password",
+      "reset"
+    ],
+    "priority": "medium",
+    "queue": "account-support",
+    "action": "draft_for_approval",
+    "reason": "confident classification; draft waits for human approval",
+    "draft": "Hi Priya, thanks for reaching out. You can reset your password from the sign-in page by choosing 'Forgot password' \u2014 we'll email you a secure link that works for 30 minutes. If the email doesn't arrive within a few minutes, check spam, then reply here and we'll help you get back in. \u2014 Support"
+  },
+  {
+    "ticket_id": "T-019",
+    "subject": "Cancel and refund",
+    "category": "refund_request",
+    "confidence": 0.778,
+    "evidence_keywords": [
+      "refund",
+      "cancel my"
+    ],
+    "priority": "medium",
+    "queue": "billing",
+    "action": "draft_for_approval",
+    "reason": "confident classification; draft waits for human approval",
+    "draft": "Hi Priya, sorry for the trouble. I've passed your refund request to our billing team with your ticket details \u2014 they'll confirm eligibility and process it to your original payment method. You'll get an email confirmation once it's done. \u2014 Support"
+  },
+  {
+    "ticket_id": "T-044",
+    "subject": "Change name on account",
+    "category": "account_change",
+    "confidence": 1.0,
+    "evidence_keywords": [
+      "change my name"
+    ],
+    "priority": "normal",
+    "queue": "account-support",
+    "action": "draft_for_approval",
+    "reason": "confident classification; draft waits for human approval",
+    "draft": "Hi Marco, happy to help. You can update your account details under Settings \u2192 Profile; email changes need a quick confirmation click on the new address. If anything there is greyed out, reply here and we'll make the change for you after a quick identity check. \u2014 Support"
+  },
+  {
+    "ticket_id": "T-039",
+    "subject": "Crash loop",
+    "category": "bug_report",
+    "confidence": 1.0,
+    "evidence_keywords": [
+      "crash"
+    ],
+    "priority": "high",
+    "queue": "product-support",
+    "action": "draft_for_approval",
+    "reason": "confident classification; draft waits for human approval",
+    "draft": "Hi Anna, thanks for reporting this \u2014 sorry for the disruption. I've logged it for our product team with your details. To help us reproduce it, could you confirm your device/browser and the steps right before it happened? We'll update you here as soon as there's a fix or workaround. \u2014 Support"
+  },
+  {
+    "ticket_id": "T-011",
+    "subject": "Billing question",
+    "category": "billing_invoice",
+    "confidence": 1.0,
+    "evidence_keywords": [
+      "invoice",
+      "charged",
+      "charge",
+      "billing",
+      "price",
+      "renewal"
+    ],
+    "priority": "normal",
+    "queue": "billing",
+    "action": "draft_for_approval",
+    "reason": "confident classification; draft waits for human approval",
+    "draft": "Hi Omar, thanks for your message. You can download invoices and receipts any time under Settings \u2192 Billing \u2192 Invoices. If a charge looks wrong, reply with the date and amount and our billing team will review it within one business day. \u2014 Support"
+  }
+]
