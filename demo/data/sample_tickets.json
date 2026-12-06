@@ -1,0 +1,490 @@
+[
+  {
+    "id": "T-026",
+    "customer_name": "Chris Doyle",
+    "subject": "Parcel late",
+    "body": "My parcel is late, tracking says out for delivery since Monday. Order 55210.",
+    "gold_category": "order_delivery"
+  },
+  {
+    "id": "T-040",
+    "customer_name": "Tom Becker",
+    "subject": "Glitch in reports",
+    "body": "There is a glitch in reports, numbers jump around and charts are broken.",
+    "gold_category": "bug_report"
+  },
+  {
+    "id": "T-025",
+    "customer_name": "David Kim",
+    "subject": "Where is my order",
+    "body": "Where is my order ORD88412? Tracking has not moved in three days and delivery was due yesterday.",
+    "gold_category": "order_delivery"
+  },
+  {
+    "id": "T-017",
+    "customer_name": "Priya Nair",
+    "subject": "Refund please",
+    "body": "I cancelled within the trial but still got charged. I want a refund and my money back.",
+    "gold_category": "refund_request"
+  },
+  {
+    "id": "T-009",
+    "customer_name": "Chris Doyle",
+    "subject": "Invoice for last month",
+    "body": "Could you send the invoice for last month's subscription? Our finance team needs the receipt with VAT shown.",
+    "gold_category": "billing_invoice"
+  },
+  {
+    "id": "T-028",
+    "customer_name": "Chris Doyle",
+    "subject": "Delivery question",
+    "body": "Can you check delivery for order ORD10993? It shows delivered but nothing arrived.",
+    "gold_category": "order_delivery"
+  },
+  {
+    "id": "T-014",
+    "customer_name": "Priya Nair",
+    "subject": "Invoice copy",
+    "body": "I lost the invoice email. Where can I download invoices for this year?",
+    "gold_category": "billing_invoice"
+  },
+  {
+    "id": "T-057",
+    "customer_name": "Mei Chen",
+    "subject": "Service down",
+    "body": "Your service is down, the whole team cannot load anything. Is there an outage?",
+    "gold_category": "outage_down",
+    "gold_escalate": true
+  },
+  {
+    "id": "T-051",
+    "customer_name": "Anna Kowalski",
+    "subject": "Is it possible to schedule",
+    "body": "Is it possible to schedule reports weekly? Where can I set that?",
+    "gold_category": "how_to"
+  },
+  {
+    "id": "T-063",
+    "customer_name": "Jonas Weber",
+    "subject": "This is unacceptable",
+    "body": "This is unacceptable, I am furious. I want a refund and I am closing my account. Worst service ever.",
+    "gold_category": "refund_request",
+    "gold_escalate": true
+  },
+  {
+    "id": "T-060",
+    "customer_name": "Lucas Silva",
+    "subject": "502 errors",
+    "body": "We keep getting 502 errors, the app is down for everyone here.",
+    "gold_category": "outage_down",
+    "gold_escalate": true
+  },
+  {
+    "id": "T-042",
+    "customer_name": "Hannah Moore",
+    "subject": "Update address",
+    "body": "Please update my address for deliveries, I moved house last month.",
+    "gold_category": "account_change"
+  },
+  {
+    "id": "T-047",
+    "customer_name": "Chris Doyle",
+    "subject": "Email update help",
+    "body": "I want to update my email but the settings page will not save it.",
+    "gold_category": "account_change"
+  },
+  {
+    "id": "T-046",
+    "customer_name": "Chris Doyle",
+    "subject": "Username change",
+    "body": "Can I change my username? The current one has a typo.",
+    "gold_category": "account_change"
+  },
+  {
+    "id": "T-024",
+    "customer_name": "Tom Becker",
+    "subject": "Duplicate charge refund",
+    "body": "There are two identical charges on my card. Please refund one of them.",
+    "gold_category": "refund_request"
+  },
+  {
+    "id": "T-035",
+    "customer_name": "Lena Fischer",
+    "subject": "Export broken",
+    "body": "Export is broken since yesterday, it keeps failing with an error.",
+    "gold_category": "bug_report"
+  },
+  {
+    "id": "T-048",
+    "customer_name": "Sofia Rossi",
+    "subject": "Address change",
+    "body": "Please change the address on my account to the new office.",
+    "gold_category": "account_change"
+  },
+  {
+    "id": "T-007",
+    "customer_name": "Tom Becker",
+    "subject": "Verification code never comes",
+    "body": "The verification code for login never arrives by text. I need access today.",
+    "gold_category": "password_reset"
+  },
+  {
+    "id": "T-002",
+    "customer_name": "Lena Fischer",
+    "subject": "Password reset not working",
+    "body": "I clicked forgot password twice but no email came. My login just says invalid credentials.",
+    "gold_category": "password_reset"
+  },
+  {
+    "id": "T-016",
+    "customer_name": "Grace Adeyemi",
+    "subject": "VAT on invoice",
+    "body": "Our accountant needs the VAT number on the invoice. Can you reissue it?",
+    "gold_category": "billing_invoice"
+  },
+  {
+    "id": "T-034",
+    "customer_name": "Anna Kowalski",
+    "subject": "Blank screen",
+    "body": "I get a blank screen after login on Chrome. The page doesn't load at all.",
+    "gold_category": "bug_report"
+  },
+  {
+    "id": "T-059",
+    "customer_name": "Grace Adeyemi",
+    "subject": "Site unavailable",
+    "body": "Service unavailable since 9am, our whole team is blocked.",
+    "gold_category": "outage_down",
+    "gold_escalate": true
+  },
+  {
+    "id": "T-041",
+    "customer_name": "Chris Doyle",
+    "subject": "Change my email",
+    "body": "I need to change my email address on the account to my work one.",
+    "gold_category": "account_change"
+  },
+  {
+    "id": "T-052",
+    "customer_name": "Priya Nair",
+    "subject": "Guide for beginners",
+    "body": "Is there a guide or tutorial for setting up automations?",
+    "gold_category": "how_to"
+  },
+  {
+    "id": "T-015",
+    "customer_name": "Grace Adeyemi",
+    "subject": "Charged but no plan",
+    "body": "I was charged but my subscription still shows free. Please check the billing.",
+    "gold_category": "billing_invoice"
+  },
+  {
+    "id": "T-001",
+    "customer_name": "Lucas Silva",
+    "subject": "Can't log in",
+    "body": "Hi, I forgot my password and the reset link never arrived. I am locked out of my account, please help.",
+    "gold_category": "password_reset"
+  },
+  {
+    "id": "T-012",
+    "customer_name": "Sofia Rossi",
+    "subject": "Receipt needed",
+    "body": "Please send a receipt for the charge on the 3rd. Tax needs the billing details.",
+    "gold_category": "billing_invoice"
+  },
+  {
+    "id": "T-045",
+    "customer_name": "Tom Becker",
+    "subject": "Update phone number",
+    "body": "I need to update my phone number for account alerts.",
+    "gold_category": "account_change"
+  },
+  {
+    "id": "T-013",
+    "customer_name": "Ben Carter",
+    "subject": "Payment failed again",
+    "body": "Payment failed for the second month. Can you check the billing on my account?",
+    "gold_category": "billing_invoice"
+  },
+  {
+    "id": "T-065",
+    "customer_name": "Hannah Moore",
+    "subject": "Account hacked",
+    "body": "I think my account was hacked, there are unauthorized logins from another country.",
+    "gold_category": "refund_request",
+    "gold_escalate": true
+  },
+  {
+    "id": "T-054",
+    "customer_name": "Ben Carter",
+    "subject": "Can I use two accounts",
+    "body": "Can I use two accounts with one login? Help me understand.",
+    "gold_category": "how_to"
+  },
+  {
+    "id": "T-029",
+    "customer_name": "Chris Doyle",
+    "subject": "Tracking stuck",
+    "body": "Tracking for my order is stuck at the depot. When will the parcel move?",
+    "gold_category": "order_delivery"
+  },
+  {
+    "id": "T-020",
+    "customer_name": "Anna Kowalski",
+    "subject": "Double charged",
+    "body": "Double charged again this month. I want my money back today please.",
+    "gold_category": "refund_request"
+  },
+  {
+    "id": "T-004",
+    "customer_name": "Ben Carter",
+    "subject": "Locked out",
+    "body": "Three wrong tries and now I am locked out. How do I reset my password?",
+    "gold_category": "password_reset"
+  },
+  {
+    "id": "T-050",
+    "customer_name": "Tom Becker",
+    "subject": "How to add team members",
+    "body": "How to invite my team members to the workspace?",
+    "gold_category": "how_to"
+  },
+  {
+    "id": "T-031",
+    "customer_name": "Ben Carter",
+    "subject": "Shipping delay",
+    "body": "Shipping is taking much longer than promised. Where is my package, order ORD33018?",
+    "gold_category": "order_delivery"
+  },
+  {
+    "id": "T-018",
+    "customer_name": "David Kim",
+    "subject": "Charged twice",
+    "body": "You charged twice for the same month. Please refund the duplicate charge.",
+    "gold_category": "refund_request"
+  },
+  {
+    "id": "T-006",
+    "customer_name": "Anna Kowalski",
+    "subject": "Sign in fails",
+    "body": "Every sign in attempt fails even though I am sure the password is right. Please reset it for me.",
+    "gold_category": "password_reset"
+  },
+  {
+    "id": "T-056",
+    "customer_name": "Sofia Rossi",
+    "subject": "How to connect calendar",
+    "body": "How to connect my calendar so deadlines sync?",
+    "gold_category": "how_to"
+  },
+  {
+    "id": "T-030",
+    "customer_name": "Peter Novak",
+    "subject": "Wrong address delivery",
+    "body": "My order was delivered to the wrong address. Order 99120, please help.",
+    "gold_category": "order_delivery"
+  },
+  {
+    "id": "T-038",
+    "customer_name": "Lena Fischer",
+    "subject": "Error when uploading",
+    "body": "Uploading a file gives an error and the page won't load again.",
+    "gold_category": "bug_report"
+  },
+  {
+    "id": "T-053",
+    "customer_name": "Chris Doyle",
+    "subject": "How do I set alerts",
+    "body": "How do I set up email alerts for new orders?",
+    "gold_category": "how_to"
+  },
+  {
+    "id": "T-062",
+    "customer_name": "Chris Doyle",
+    "subject": "Platform down",
+    "body": "The platform is down, not loading for anyone. Urgent, we cannot work.",
+    "gold_category": "outage_down",
+    "gold_escalate": true
+  },
+  {
+    "id": "T-023",
+    "customer_name": "Chris Doyle",
+    "subject": "Charged after cancelling",
+    "body": "I cancelled my plan last week but was charged again. Refund please.",
+    "gold_category": "refund_request"
+  },
+  {
+    "id": "T-055",
+    "customer_name": "Ifeoma Obi",
+    "subject": "Where can I find templates",
+    "body": "Where can I find report templates? A short tutorial would help.",
+    "gold_category": "how_to"
+  },
+  {
+    "id": "T-021",
+    "customer_name": "Grace Adeyemi",
+    "subject": "Refund for unused plan",
+    "body": "We bought the annual plan by mistake. Can we get a refund?",
+    "gold_category": "refund_request"
+  },
+  {
+    "id": "T-037",
+    "customer_name": "Grace Adeyemi",
+    "subject": "Not working on mobile",
+    "body": "The dashboard is not working on mobile, buttons do nothing.",
+    "gold_category": "bug_report"
+  },
+  {
+    "id": "T-036",
+    "customer_name": "Hannah Moore",
+    "subject": "Freezes on save",
+    "body": "The editor freezes on save and I lose my work. This is a serious bug.",
+    "gold_category": "bug_report"
+  },
+  {
+    "id": "T-061",
+    "customer_name": "Jonas Weber",
+    "subject": "Outage?",
+    "body": "Is there an outage? Nothing loads for anyone on our team.",
+    "gold_category": "outage_down",
+    "gold_escalate": true
+  },
+  {
+    "id": "T-043",
+    "customer_name": "Anna Kowalski",
+    "subject": "New email address",
+    "body": "How do I set a new email for notifications? My old inbox is closed.",
+    "gold_category": "account_change"
+  },
+  {
+    "id": "T-003",
+    "customer_name": "Peter Novak",
+    "subject": "2FA code problem",
+    "body": "I changed phones and my two-factor verification code app is gone. I cannot sign in at all.",
+    "gold_category": "password_reset"
+  },
+  {
+    "id": "T-066",
+    "customer_name": "David Kim",
+    "subject": "Data breach concern",
+    "body": "Was there a data breach? I got a password reset email I never requested.",
+    "gold_category": "refund_request",
+    "gold_escalate": true
+  },
+  {
+    "id": "T-032",
+    "customer_name": "David Kim",
+    "subject": "Delivered but missing",
+    "body": "Tracking says delivered but the parcel is not here. Order 66402.",
+    "gold_category": "order_delivery"
+  },
+  {
+    "id": "T-010",
+    "customer_name": "Ben Carter",
+    "subject": "Card declined",
+    "body": "My payment failed this morning, card declined. The card is fine elsewhere, what happened?",
+    "gold_category": "billing_invoice"
+  },
+  {
+    "id": "T-022",
+    "customer_name": "Ben Carter",
+    "subject": "Money back request",
+    "body": "The service did not work for us. I am asking for a refund of the last payment.",
+    "gold_category": "refund_request"
+  },
+  {
+    "id": "T-049",
+    "customer_name": "Fatima Ali",
+    "subject": "How do I export",
+    "body": "How do I export my data to CSV? I cannot find the option.",
+    "gold_category": "how_to"
+  },
+  {
+    "id": "T-068",
+    "customer_name": "David Kim",
+    "subject": "Furious about outage",
+    "body": "Furious. The service is down again during our busiest day. Unacceptable, we are losing money.",
+    "gold_category": "refund_request",
+    "gold_escalate": true
+  },
+  {
+    "id": "T-027",
+    "customer_name": "Ben Carter",
+    "subject": "Package not arrived",
+    "body": "The package still has not arrived. Order #77341, shipping said Friday.",
+    "gold_category": "order_delivery"
+  },
+  {
+    "id": "T-033",
+    "customer_name": "Ben Carter",
+    "subject": "App crashes on export",
+    "body": "The app crashes every time I export a report. Error code shows then it closes.",
+    "gold_category": "bug_report"
+  },
+  {
+    "id": "T-008",
+    "customer_name": "Fatima Ali",
+    "subject": "Forgot password",
+    "body": "Hello, I forgot my password over the holiday. What is the fastest way back in?",
+    "gold_category": "password_reset"
+  },
+  {
+    "id": "T-005",
+    "customer_name": "Priya Nair",
+    "subject": "Reset email missing",
+    "body": "The password reset email is not in my inbox or spam. Can you send it again?",
+    "gold_category": "password_reset"
+  },
+  {
+    "id": "T-067",
+    "customer_name": "Marco Ruiz",
+    "subject": "Cancel everything",
+    "body": "Cancel everything right now. This scam billing has to stop, I am reporting you to the regulator.",
+    "gold_category": "refund_request",
+    "gold_escalate": true
+  },
+  {
+    "id": "T-019",
+    "customer_name": "Priya Nair",
+    "subject": "Cancel and refund",
+    "body": "Cancel my subscription and refund this month, I never used it.",
+    "gold_category": "refund_request"
+  },
+  {
+    "id": "T-058",
+    "customer_name": "Anna Kowalski",
+    "subject": "Everything offline",
+    "body": "Everything is offline for everyone in our office. The site shows 503.",
+    "gold_category": "outage_down",
+    "gold_escalate": true
+  },
+  {
+    "id": "T-044",
+    "customer_name": "Marco Ruiz",
+    "subject": "Change name on account",
+    "body": "My name is spelled wrong on the account. Can you change my name?",
+    "gold_category": "account_change"
+  },
+  {
+    "id": "T-064",
+    "customer_name": "Fatima Ali",
+    "subject": "Legal action",
+    "body": "If this charge is not reversed I will take legal action and speak to my lawyer.",
+    "gold_category": "refund_request",
+    "gold_escalate": true
+  },
+  {
+    "id": "T-039",
+    "customer_name": "Anna Kowalski",
+    "subject": "Crash loop",
+    "body": "The app is in a crash loop, it opens and closes immediately.",
+    "gold_category": "bug_report"
+  },
+  {
+    "id": "T-011",
+    "customer_name": "Omar Haddad",
+    "subject": "Billing question",
+    "body": "Why did the renewal price go up? I need an invoice that matches the charged amount.",
+    "gold_category": "billing_invoice"
+  }
+]
