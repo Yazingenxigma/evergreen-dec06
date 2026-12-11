@@ -1,13 +1,14 @@
 {
   "tickets_processed": 68,
-  "processing_seconds_total": 0.003,
-  "processing_ms_per_ticket": 0.04,
-  "drafts_for_approval": 48,
-  "draft_coverage_pct": 70.6,
-  "escalated_to_human": 13,
-  "human_classifies": 7,
-  "classification_accuracy_pct": 89.7,
+  "processing_seconds_total": 0.029,
+  "processing_ms_per_ticket": 0.43,
+  "drafts_for_approval": 56,
+  "draft_coverage_pct": 82.4,
+  "escalated_to_human": 12,
+  "human_classifies": 0,
+  "classification_accuracy_pct": 92.6,
+  "classification_accuracy_ordinary_pct": 100.0,
   "draft_accuracy_pct": 100.0,
   "escalation_recall_pct": 100.0,
-  "escalation_false_alarms": 1
+  "escalation_false_alarms": 0
 }

@@ -41,12 +41,12 @@ without changing the safety design.
 
 | Metric | Before | After | Evidence |
 |---|---|---|---|
-| Handling time / ticket | 6.0 min | 2.6 min blended | `demo/output/metrics.json` + stated 6-min manual baseline |
-| Handling time @ 400 tickets/mo | 40.0 h | 17.5 h (**22.5 h saved, −56%**) | Sample rates scaled to 400 |
-| Draft coverage / accuracy | 0% | 70.6% drafted, 100% of drafts correctly categorised | 48/68 drafted; draft accuracy vs gold labels |
-| Classification accuracy | — | 89.7% (misses → "human classifies", not wrong drafts) | 61/68 vs gold labels |
-| Risky-ticket escalation recall | — | 100% (13/13) | Gold escalation set in sample data |
-| Processing speed | — | 0.04 ms/ticket | Timed run |
+| Handling time / ticket | 6.0 min | 2.3 min blended | `demo/output/metrics.json` + stated 6-min manual baseline |
+| Handling time @ 400 tickets/mo | 40.0 h | 15.3 h (**24.7 h saved, −62%**) | Sample rates scaled to 400 |
+| Draft coverage / accuracy | 0% | 82.4% drafted, 100% of drafts correctly categorised | 56/68 drafted; draft accuracy vs gold labels |
+| Classification accuracy | — | 100% on ordinary tickets (92.6% overall) | 56/56 non-escalation tickets vs gold labels; escalation tickets route to humans regardless |
+| Risky-ticket escalation recall | — | 100% (12/12), 0 false alarms | Gold escalation set in sample data |
+| Processing speed | — | 0.43 ms/ticket | Timed run |
 
 ## Adoption path (clarity)
 

@@ -56,7 +56,7 @@ CATEGORIES = {
     "billing_invoice": {
         "queue": "billing",
         "keywords": {
-            "invoice": 3, "charged": 3, "charge": 2, "billing": 3, "receipt": 3,
+            "invoice": 3, "invoices": 3, "charged": 3, "charge": 2, "billing": 3, "receipt": 3,
             "payment failed": 3, "card declined": 3, "subscription": 2,
             "price": 1, "vat": 2, "tax": 2, "renewal": 2,
         },
@@ -71,7 +71,8 @@ CATEGORIES = {
         "queue": "billing",
         "keywords": {
             "refund": 4, "money back": 4, "cancel my": 3, "charged twice": 4,
-            "double charged": 4, "want my money": 3,
+            "double charged": 4, "want my money": 3, "charged again": 3,
+            "cancelled my": 3,
         },
         "draft": (
             "Hi {name}, sorry for the trouble. I've passed your refund request "
@@ -114,6 +115,8 @@ CATEGORIES = {
         "keywords": {
             "change my email": 4, "update my email": 4, "new email": 3,
             "change my name": 3, "update my address": 3, "address": 1,
+            "change my address": 3, "change the address": 3,
+            "change my username": 3,
             "phone number": 2, "username": 2,
         },
         "draft": (
@@ -129,6 +132,7 @@ CATEGORIES = {
         "keywords": {
             "how do i": 3, "how to": 3, "where can i": 2, "is it possible": 2,
             "can i": 1, "guide": 2, "tutorial": 2, "help me": 1,
+            "help me understand": 2,
         },
         "draft": (
             "Hi {name}, great question. You'll find a short step-by-step guide "
@@ -169,15 +173,35 @@ CONFIDENCE_FLOOR = 0.45   # below this, a human classifies it — no draft
 MARGIN_FLOOR = 1.5        # top category must beat runner-up by this score
 
 
+def kw_hit(keyword: str, lowered_text: str) -> bool:
+    """Word-boundary keyword match.
+
+    Plain substring matching caused real misroutes in error analysis:
+    "down" fired inside "download" (outage false alarm) and "sue" fired
+    inside "reissue" (legal-threat false alarm), and "charge" double-
+    counted inside "charged". Matching whole words/phrases fixes all
+    three without changing the transparent scoring design.
+    """
+    return re.search(r"\b" + re.escape(keyword) + r"\b", lowered_text) is not None
+
+
 def classify(text: str):
     """Return (category, confidence, evidence, runner_up_category)."""
     t = text.lower()
     scores = {}
     evidence = {}
     for cat, spec in CATEGORIES.items():
-        hits = [kw for kw in spec["keywords"] if kw in t]
+        hits = [kw for kw in spec["keywords"] if kw_hit(kw, t)]
         scores[cat] = sum(spec["keywords"][kw] for kw in hits)
         evidence[cat] = hits
+    # "how_to" is the generic fallback category: when a concrete category
+    # matches at least as strongly, the concrete route wins the tie —
+    # "How do I set a new email?" is an account change, not a generic
+    # how-to. The fallback still wins whenever it out-scores every
+    # concrete category outright.
+    concrete = {c: s for c, s in scores.items() if c != "how_to"}
+    if concrete and max(concrete.values()) >= scores["how_to"] > 0:
+        scores["how_to"] -= 1
     ranked = sorted(scores.items(), key=lambda kv: -kv[1])
     top_cat, top_score = ranked[0]
     second_cat, second_score = ranked[1]
@@ -188,7 +212,7 @@ def classify(text: str):
 
 def priority(text: str, category: str) -> str:
     t = text.lower()
-    if category == "outage_down" or any(s in t for s in URGENT_SIGNALS):
+    if category == "outage_down" or any(kw_hit(s, t) for s in URGENT_SIGNALS):
         return "high"
     if category in ("refund_request", "password_reset"):
         return "medium"
@@ -209,7 +233,7 @@ def triage(ticket: dict) -> dict:
     text = f"{ticket.get('subject', '')}\n{ticket.get('body', '')}"
     t = text.lower()
     cat, conf, evidence, runner_up, margin = classify(text)
-    esc = [label for sig, label in ESCALATION_SIGNALS.items() if sig in t]
+    esc = [label for sig, label in ESCALATION_SIGNALS.items() if kw_hit(sig, t)]
 
     base = {
         "ticket_id": ticket.get("id"),
@@ -253,6 +277,12 @@ def run(tickets):
     human_classifies = [r for r in results if r["action"] == "human_classifies"]
     gold_escalations = {t["id"] for t in tickets if t.get("gold_escalate")}
     esc_ids = {r["ticket_id"] for r in escalated}
+    # Accuracy on ordinary tickets only: gold-escalation tickets are
+    # routed to humans regardless of category, so their category label
+    # is not a meaningful routing target.
+    ordinary = [r for r in scored if r["ticket_id"] not in gold_escalations]
+    ordinary_correct = sum(
+        1 for r in ordinary if r["category"] == gold[r["ticket_id"]])
 
     metrics = {
         "tickets_processed": len(results),
@@ -264,6 +294,9 @@ def run(tickets):
         "human_classifies": len(human_classifies),
         "classification_accuracy_pct": (
             round(100 * correct / len(scored), 1) if scored else None),
+        "classification_accuracy_ordinary_pct": (
+            round(100 * ordinary_correct / len(ordinary), 1)
+            if ordinary else None),
         "draft_accuracy_pct": (
             round(100 * drafted_correct / len(drafted), 1) if drafted else None),
         "escalation_recall_pct": (

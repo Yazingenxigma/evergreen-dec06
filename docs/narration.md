@@ -19,17 +19,18 @@ Short bursts, pauses built in. If the live run hiccups, open
   "Sixty-eight sample tickets. It classifies each one, shows the evidence
   keywords behind the decision, sets priority and queue, and drafts the
   reply — personalised, with the order number pulled from the text.
-  Forty-eight drafts are waiting for one-click approval. Thirteen tickets
+  Fifty-six drafts are waiting for one-click approval. Twelve tickets
   got no draft at all — legal threats, a possible hack, outages — those
   went straight to a human, with the reason attached. Nothing is ever
   auto-sent."
 
 - **1:30–1:50 — The numbers.**
   "Measured on this sample: handling time drops from six minutes a ticket
-  to two-point-six — fifty-six percent less. At four hundred tickets a
-  month that's twenty-two and a half hours saved. Every draft was in the
-  right category, and every risky ticket was caught. Build effort:
-  three days."
+  to two-point-three — sixty-two percent less. At four hundred tickets a
+  month that's just under twenty-five hours saved. Every draft was in the
+  right category, and every risky ticket was caught — with zero false
+  alarms, after we fixed a bug where the word 'download' looked like an
+  outage. Build effort: three days."
 
 - **1:50–2:00 — The close.**
   "The repo has the demo, the scorecard, the one-pager and the adoption

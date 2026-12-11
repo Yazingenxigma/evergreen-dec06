@@ -1,19 +1,5 @@
 [
   {
-    "ticket_id": "T-014",
-    "subject": "Invoice copy",
-    "category": "billing_invoice",
-    "confidence": 0.333,
-    "evidence_keywords": [
-      "invoice"
-    ],
-    "priority": "normal",
-    "queue": "billing",
-    "action": "human_classifies",
-    "reason": "low confidence (0.33) or close call vs how_to \u2014 human decides, no draft",
-    "draft": null
-  },
-  {
     "ticket_id": "T-057",
     "subject": "Service down",
     "category": "outage_down",
@@ -47,7 +33,7 @@
     "ticket_id": "T-060",
     "subject": "502 errors",
     "category": "outage_down",
-    "confidence": 0.727,
+    "confidence": 1.0,
     "evidence_keywords": [
       "down",
       "everyone",
@@ -57,49 +43,6 @@
     "queue": "incident",
     "action": "escalate_to_human",
     "reason": "possible outage \u2014 incident process, no canned draft",
-    "draft": null
-  },
-  {
-    "ticket_id": "T-046",
-    "subject": "Username change",
-    "category": "account_change",
-    "confidence": 0.667,
-    "evidence_keywords": [
-      "username"
-    ],
-    "priority": "normal",
-    "queue": "account-support",
-    "action": "human_classifies",
-    "reason": "low confidence (0.67) or close call vs how_to \u2014 human decides, no draft",
-    "draft": null
-  },
-  {
-    "ticket_id": "T-048",
-    "subject": "Address change",
-    "category": "account_change",
-    "confidence": 1.0,
-    "evidence_keywords": [
-      "address"
-    ],
-    "priority": "normal",
-    "queue": "account-support",
-    "action": "human_classifies",
-    "reason": "low confidence (1.00) or close call vs password_reset \u2014 human decides, no draft",
-    "draft": null
-  },
-  {
-    "ticket_id": "T-016",
-    "subject": "VAT on invoice",
-    "category": "billing_invoice",
-    "confidence": 1.0,
-    "evidence_keywords": [
-      "invoice",
-      "vat"
-    ],
-    "priority": "normal",
-    "queue": "billing",
-    "action": "escalate_to_human",
-    "reason": "escalation signal: legal threat",
     "draft": null
   },
   {
@@ -121,42 +64,12 @@
     "ticket_id": "T-065",
     "subject": "Account hacked",
     "category": "password_reset",
-    "confidence": 1.0,
-    "evidence_keywords": [
-      "login"
-    ],
+    "confidence": 0.0,
+    "evidence_keywords": [],
     "priority": "medium",
     "queue": "account-support",
     "action": "escalate_to_human",
     "reason": "escalation signal: security incident",
-    "draft": null
-  },
-  {
-    "ticket_id": "T-054",
-    "subject": "Can I use two accounts",
-    "category": "password_reset",
-    "confidence": 0.5,
-    "evidence_keywords": [
-      "login"
-    ],
-    "priority": "medium",
-    "queue": "account-support",
-    "action": "human_classifies",
-    "reason": "low confidence (0.50) or close call vs how_to \u2014 human decides, no draft",
-    "draft": null
-  },
-  {
-    "ticket_id": "T-053",
-    "subject": "How do I set alerts",
-    "category": "how_to",
-    "confidence": 0.6,
-    "evidence_keywords": [
-      "how do i"
-    ],
-    "priority": "normal",
-    "queue": "product-support",
-    "action": "human_classifies",
-    "reason": "low confidence (0.60) or close call vs order_delivery \u2014 human decides, no draft",
     "draft": null
   },
   {
@@ -175,21 +88,6 @@
     "draft": null
   },
   {
-    "ticket_id": "T-023",
-    "subject": "Charged after cancelling",
-    "category": "billing_invoice",
-    "confidence": 0.556,
-    "evidence_keywords": [
-      "charged",
-      "charge"
-    ],
-    "priority": "normal",
-    "queue": "billing",
-    "action": "human_classifies",
-    "reason": "low confidence (0.56) or close call vs refund_request \u2014 human decides, no draft",
-    "draft": null
-  },
-  {
     "ticket_id": "T-061",
     "subject": "Outage?",
     "category": "outage_down",
@@ -201,21 +99,6 @@
     "queue": "incident",
     "action": "escalate_to_human",
     "reason": "possible outage \u2014 incident process, no canned draft",
-    "draft": null
-  },
-  {
-    "ticket_id": "T-043",
-    "subject": "New email address",
-    "category": "account_change",
-    "confidence": 0.571,
-    "evidence_keywords": [
-      "new email",
-      "address"
-    ],
-    "priority": "normal",
-    "queue": "account-support",
-    "action": "human_classifies",
-    "reason": "low confidence (0.57) or close call vs how_to \u2014 human decides, no draft",
     "draft": null
   },
   {

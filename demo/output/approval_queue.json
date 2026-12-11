@@ -53,7 +53,7 @@
     "ticket_id": "T-017",
     "subject": "Refund please",
     "category": "refund_request",
-    "confidence": 0.615,
+    "confidence": 0.727,
     "evidence_keywords": [
       "refund",
       "money back"
@@ -97,6 +97,21 @@
     "action": "draft_for_approval",
     "reason": "confident classification; draft waits for human approval",
     "draft": "Hi Chris, thanks for checking in. I can see order ORD10993 on your account. Tracking updates appear as soon as the carrier scans the parcel; if there's no movement for 48 hours, reply here and we'll chase the carrier for you. \u2014 Support"
+  },
+  {
+    "ticket_id": "T-014",
+    "subject": "Invoice copy",
+    "category": "billing_invoice",
+    "confidence": 0.75,
+    "evidence_keywords": [
+      "invoice",
+      "invoices"
+    ],
+    "priority": "normal",
+    "queue": "billing",
+    "action": "draft_for_approval",
+    "reason": "confident classification; draft waits for human approval",
+    "draft": "Hi Priya, thanks for your message. You can download invoices and receipts any time under Settings \u2192 Billing \u2192 Invoices. If a charge looks wrong, reply with the date and amount and our billing team will review it within one business day. \u2014 Support"
   },
   {
     "ticket_id": "T-051",
@@ -144,6 +159,21 @@
     "draft": "Hi Chris, happy to help. You can update your account details under Settings \u2192 Profile; email changes need a quick confirmation click on the new address. If anything there is greyed out, reply here and we'll make the change for you after a quick identity check. \u2014 Support"
   },
   {
+    "ticket_id": "T-046",
+    "subject": "Username change",
+    "category": "account_change",
+    "confidence": 1.0,
+    "evidence_keywords": [
+      "change my username",
+      "username"
+    ],
+    "priority": "normal",
+    "queue": "account-support",
+    "action": "draft_for_approval",
+    "reason": "confident classification; draft waits for human approval",
+    "draft": "Hi Chris, happy to help. You can update your account details under Settings \u2192 Profile; email changes need a quick confirmation click on the new address. If anything there is greyed out, reply here and we'll make the change for you after a quick identity check. \u2014 Support"
+  },
+  {
     "ticket_id": "T-024",
     "subject": "Duplicate charge refund",
     "category": "refund_request",
@@ -172,6 +202,21 @@
     "action": "draft_for_approval",
     "reason": "confident classification; draft waits for human approval",
     "draft": "Hi Lena, thanks for reporting this \u2014 sorry for the disruption. I've logged it for our product team with your details. To help us reproduce it, could you confirm your device/browser and the steps right before it happened? We'll update you here as soon as there's a fix or workaround. \u2014 Support"
+  },
+  {
+    "ticket_id": "T-048",
+    "subject": "Address change",
+    "category": "account_change",
+    "confidence": 1.0,
+    "evidence_keywords": [
+      "address",
+      "change the address"
+    ],
+    "priority": "normal",
+    "queue": "account-support",
+    "action": "draft_for_approval",
+    "reason": "confident classification; draft waits for human approval",
+    "draft": "Hi Sofia, happy to help. You can update your account details under Settings \u2192 Profile; email changes need a quick confirmation click on the new address. If anything there is greyed out, reply here and we'll make the change for you after a quick identity check. \u2014 Support"
   },
   {
     "ticket_id": "T-007",
@@ -204,6 +249,21 @@
     "action": "draft_for_approval",
     "reason": "confident classification; draft waits for human approval",
     "draft": "Hi Lena, thanks for reaching out. You can reset your password from the sign-in page by choosing 'Forgot password' \u2014 we'll email you a secure link that works for 30 minutes. If the email doesn't arrive within a few minutes, check spam, then reply here and we'll help you get back in. \u2014 Support"
+  },
+  {
+    "ticket_id": "T-016",
+    "subject": "VAT on invoice",
+    "category": "billing_invoice",
+    "confidence": 1.0,
+    "evidence_keywords": [
+      "invoice",
+      "vat"
+    ],
+    "priority": "normal",
+    "queue": "billing",
+    "action": "draft_for_approval",
+    "reason": "confident classification; draft waits for human approval",
+    "draft": "Hi Grace, thanks for your message. You can download invoices and receipts any time under Settings \u2192 Billing \u2192 Invoices. If a charge looks wrong, reply with the date and amount and our billing team will review it within one business day. \u2014 Support"
   },
   {
     "ticket_id": "T-034",
@@ -257,7 +317,6 @@
     "confidence": 1.0,
     "evidence_keywords": [
       "charged",
-      "charge",
       "billing",
       "subscription"
     ],
@@ -332,6 +391,22 @@
     "draft": "Hi Ben, thanks for your message. You can download invoices and receipts any time under Settings \u2192 Billing \u2192 Invoices. If a charge looks wrong, reply with the date and amount and our billing team will review it within one business day. \u2014 Support"
   },
   {
+    "ticket_id": "T-054",
+    "subject": "Can I use two accounts",
+    "category": "how_to",
+    "confidence": 0.667,
+    "evidence_keywords": [
+      "can i",
+      "help me",
+      "help me understand"
+    ],
+    "priority": "normal",
+    "queue": "product-support",
+    "action": "draft_for_approval",
+    "reason": "confident classification; draft waits for human approval",
+    "draft": "Hi Ben, great question. You'll find a short step-by-step guide in our Help Centre under the topic you mentioned; if you'd like, reply with what you're trying to achieve and we'll walk you through it here. \u2014 Support"
+  },
+  {
     "ticket_id": "T-029",
     "subject": "Tracking stuck",
     "category": "order_delivery",
@@ -351,11 +426,12 @@
     "ticket_id": "T-020",
     "subject": "Double charged",
     "category": "refund_request",
-    "confidence": 0.688,
+    "confidence": 0.824,
     "evidence_keywords": [
       "money back",
       "double charged",
-      "want my money"
+      "want my money",
+      "charged again"
     ],
     "priority": "high",
     "queue": "billing",
@@ -367,7 +443,7 @@
     "ticket_id": "T-004",
     "subject": "Locked out",
     "category": "password_reset",
-    "confidence": 0.769,
+    "confidence": 0.833,
     "evidence_keywords": [
       "password",
       "reset",
@@ -449,7 +525,7 @@
     "evidence_keywords": [
       "how to"
     ],
-    "priority": "high",
+    "priority": "normal",
     "queue": "product-support",
     "action": "draft_for_approval",
     "reason": "confident classification; draft waits for human approval",
@@ -487,10 +563,40 @@
     "draft": "Hi Lena, thanks for reporting this \u2014 sorry for the disruption. I've logged it for our product team with your details. To help us reproduce it, could you confirm your device/browser and the steps right before it happened? We'll update you here as soon as there's a fix or workaround. \u2014 Support"
   },
   {
+    "ticket_id": "T-053",
+    "subject": "How do I set alerts",
+    "category": "how_to",
+    "confidence": 1.0,
+    "evidence_keywords": [
+      "how do i"
+    ],
+    "priority": "normal",
+    "queue": "product-support",
+    "action": "draft_for_approval",
+    "reason": "confident classification; draft waits for human approval",
+    "draft": "Hi Chris, great question. You'll find a short step-by-step guide in our Help Centre under the topic you mentioned; if you'd like, reply with what you're trying to achieve and we'll walk you through it here. \u2014 Support"
+  },
+  {
+    "ticket_id": "T-023",
+    "subject": "Charged after cancelling",
+    "category": "refund_request",
+    "confidence": 0.769,
+    "evidence_keywords": [
+      "refund",
+      "charged again",
+      "cancelled my"
+    ],
+    "priority": "medium",
+    "queue": "billing",
+    "action": "draft_for_approval",
+    "reason": "confident classification; draft waits for human approval",
+    "draft": "Hi Chris, sorry for the trouble. I've passed your refund request to our billing team with your ticket details \u2014 they'll confirm eligibility and process it to your original payment method. You'll get an email confirmation once it's done. \u2014 Support"
+  },
+  {
     "ticket_id": "T-055",
     "subject": "Where can I find templates",
     "category": "how_to",
-    "confidence": 0.833,
+    "confidence": 1.0,
     "evidence_keywords": [
       "where can i",
       "can i",
@@ -544,6 +650,21 @@
     "action": "draft_for_approval",
     "reason": "confident classification; draft waits for human approval",
     "draft": "Hi Hannah, thanks for reporting this \u2014 sorry for the disruption. I've logged it for our product team with your details. To help us reproduce it, could you confirm your device/browser and the steps right before it happened? We'll update you here as soon as there's a fix or workaround. \u2014 Support"
+  },
+  {
+    "ticket_id": "T-043",
+    "subject": "New email address",
+    "category": "account_change",
+    "confidence": 0.667,
+    "evidence_keywords": [
+      "new email",
+      "address"
+    ],
+    "priority": "normal",
+    "queue": "account-support",
+    "action": "draft_for_approval",
+    "reason": "confident classification; draft waits for human approval",
+    "draft": "Hi Anna, happy to help. You can update your account details under Settings \u2192 Profile; email changes need a quick confirmation click on the new address. If anything there is greyed out, reply here and we'll make the change for you after a quick identity check. \u2014 Support"
   },
   {
     "ticket_id": "T-003",
@@ -646,8 +767,7 @@
     "category": "bug_report",
     "confidence": 1.0,
     "evidence_keywords": [
-      "error",
-      "crash"
+      "error"
     ],
     "priority": "normal",
     "queue": "product-support",
@@ -736,7 +856,6 @@
     "evidence_keywords": [
       "invoice",
       "charged",
-      "charge",
       "billing",
       "price",
       "renewal"

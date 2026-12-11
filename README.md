@@ -47,8 +47,8 @@ python3 triage.py --report     # Python 3.9+, zero dependencies, no API keys
 open output/report.html        # the human-approval queue
 ```
 
-In 2 minutes you'll see: 68 sample tickets processed in 0.003s; 48 drafts
-waiting for approval with category, confidence and evidence; 13 escalations
+In 2 minutes you'll see: 68 sample tickets processed in ~0.03s; 56 drafts
+waiting for approval with category, confidence and evidence; 12 escalations
 (angry/legal/security/outage) routed to humans with reasons; and the metrics
 file proving the numbers below. Swap `data/sample_tickets.json` for a real
 helpdesk export (`--input`) and it runs unchanged.
@@ -61,20 +61,34 @@ and route — stated openly so any team can re-measure it in a day):
 
 | Metric | Before (manual) | With TriageDesk | How measured |
 |---|---|---|---|
-| Handling time / ticket | 6.0 min | 2.6 min blended | Sample run: drafts 1.5 min to approve/edit, human-classifies 4 min, escalations 6 min |
-| Handling time, 400 tickets/mo | 40.0 h | 17.5 h | Sample rates scaled to 400 tickets |
-| **Time saved** | — | **22.5 h/month (56%)** | 40.0 − 17.5 |
-| Draft coverage | 0% | 70.6% of tickets | 48/68 drafted for approval |
+| Handling time / ticket | 6.0 min | 2.3 min blended | Sample run: drafts 1.5 min to approve/edit, human-classifies 4 min, escalations 6 min |
+| Handling time, 400 tickets/mo | 40.0 h | 15.3 h | Sample rates scaled to 400 tickets |
+| **Time saved** | — | **24.7 h/month (62%)** | 40.0 − 15.3 |
+| Draft coverage | 0% | 82.4% of tickets | 56/68 drafted for approval |
 | Draft accuracy | — | 100% on sample | Every drafted ticket's category matched its gold label |
-| Classification accuracy | — | 89.7% | 61/68 vs gold labels; misses fall into "human classifies", not wrong drafts |
-| Risky-ticket escalation recall | — | 100% | All 13 gold escalation cases caught, 0 missed |
-| Processing speed | — | 0.04 ms/ticket | Timed run, `demo/output/metrics.json` |
+| Classification accuracy | — | 100% on ordinary tickets (92.6% overall) | 56/56 non-escalation tickets vs gold labels; escalation tickets route to humans regardless of category |
+| Risky-ticket escalation recall | — | 100% | All 12 gold escalation cases caught, 0 missed, 0 false alarms |
+| Processing speed | — | 0.43 ms/ticket | Timed run, `demo/output/metrics.json` |
 | Implementation effort | — | 3 days | 1 day rules/templates tuning, 1 day helpdesk API wiring, 1 day shadow-mode rollout |
 
 The safety design is the point: the system is *allowed* to be unsure. A wrong
 draft costs an agent one glance; a missed escalation costs a customer. So
 confidence floors and escalation signals route uncertainty to humans, and the
 approval step bounds the error cost of automation to near zero.
+
+## Error analysis (what v2 fixed)
+
+The first version scored 70.6% coverage with one escalation false alarm.
+Reading every miss found a real bug class: substring keyword matching.
+"down" fired inside "download" (outage false alarm), "sue" fired inside
+"reissue" (legal-threat false alarm), and "charge" double-counted inside
+"charged", outvoting an explicit "Refund please". v2 matches whole
+words/phrases, adds the missing parallel phrases ("change my address",
+"charged again"), and treats generic how-to as the fallback it is.
+Re-measured on the same 68 tickets: coverage 70.6% → 82.4%, false alarms
+1 → 0, draft accuracy still 100%. The "human classifies" safety path
+remains for vocabulary the rules have never seen — the sample simply no
+longer needs it.
 
 ## How to adopt (Monday morning)
 

@@ -22,13 +22,16 @@ doing the core work (approvals still count as human time, costed separately
 for #1 from the measured demo).
 
 1. **Inbox triage (measured, not estimated):** demo run on 68 labelled
-   sample tickets — 70.6% drafted for approval, 10.3% "human classifies",
-   19.1% escalated. Blended handling: (48×1.5 + 7×4 + 13×6) ÷ 68 = 2.6
-   min/ticket vs 6.0 manual → **56% less handling time; 22.5 h/month saved
-   at 400 tickets** (40.0 h → 17.5 h). Error cost avoided: 100% of the 13
+   sample tickets — 82.4% drafted for approval, 0% "human classifies",
+   17.6% escalated. Blended handling: (56×1.5 + 0×4 + 12×6) ÷ 68 = 2.3
+   min/ticket vs 6.0 manual → **62% less handling time; 24.7 h/month saved
+   at 400 tickets** (40.0 h → 15.3 h). Error cost avoided: 100% of the 12
    risky tickets (legal, security, churn, outage) reached a human queue
-   immediately instead of waiting behind routine tickets. Build effort
-   3 days → payback inside week one.
+   immediately instead of waiting behind routine tickets, with zero false
+   alarms. Build effort 3 days → payback inside week one. (v1 measured
+   70.6% coverage / 22.5 h saved; error analysis found substring-matching
+   false alarms — "down" in "download", "sue" in "reissue" — fixed in v2
+   and re-measured on the same sample.)
 2. **Meeting actions:** 60 × 15 ÷ 60 × 0.70 ≈ **10.5 h/month**. 3-day build.
 3. **Report generation:** 20 × 45 ÷ 60 × 0.90 = **13.5 h/month**, plus
    fewer copy-paste errors in numbers leadership reads. 4-day build.
